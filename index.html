@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+   <meta charset="UTF-8">
+   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+   <!-- <script src="https://unpkg.com/vue@3/dist/vue.global.js"></script> -->
+   <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+   <title>Document</title>
+</head>
+
+<body class="flex flex-col min-h-screen">
+
+
+
+   <header>
+      <nav class="bg-black py-5 ">
+         <div class="cotainer mx-auto flex items-center justify-between">
+            <a href="" class="logo text-white font-bold t6ext-2x1">LITECH ACADEMY </a>
+            <div class="links flex gap-4">
+               <a class="text-red-500 hover:text-red-800" href="">HOME</a>
+               <a class="text-red-500 hover:text-red-800" href="./pages/about.html">ABOUT</a>
+               <a class="text-red-500 hover:text-red-800" href="./pages/contact.html">CONTACT</a>
+
+
+
+            </div>
+
+         </div>
+      </nav>
+   </header>
+
+   <div class="m-5 text-center">
+      <div id="count" class="text-3xl">COUNT: 0</div>
+      <button id="plus-btn" class="bg-red-500 py-2 px-4 text-white rounded-lg">CLICK</button>
+   </div>
+
+
+   <main class="flex-grow">
+      <section class="py-5">
+         <div class="container mx-auto ">
+            <h1 class="text-center text-2xl text-red-500 font-bold">PRODUCTS</h1>
+            <div id="products" class="grid md:grid-cols-3 gap-4">
+               <div class="bg-white rounded-xl shadow-md overflow-hidden card-hover group">
+                <div class="relative overflow-hidden">
+                    <img 
+                        src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/968e8180-e165-4fdc-9f71-88289f5de255.png" 
+                        alt="Erkaklar uchun zamonaviy futbolka, oq rangda, premium mato"
+                        class="w-full h-48 object-contain transition-transform duration-300 group-hover:scale-105"
+                    >
+                    <div class="absolute top-2 right-2 bg-blue-600 text-white text-xs px-2 py-1 rounded-full">
+                        erkaklar kiyimi
+                    </div>
+                </div>
+                <div class="p-4">
+                    <h3 class="font-semibold text-lg text-gray-800 mb-2 line-clamp-2">
+                        Erkaklar uchun zamonaviy futbolka
+                    </h3>
+                    <p class="text-blue-600 font-bold text-xl mb-3">
+                        $109.95
+                    </p>
+                    <div class="flex items-center mb-3">
+                        <div class="flex mr-2">
+                            <i class="fas fa-star rating-star"></i>
+                            <i class="fas fa-star rating-star"></i>
+                            <i class="fas fa-star rating-star"></i>
+                            <i class="fas fa-star rating-star"></i>
+                            <i class="fas fa-star-half-alt rating-star"></i>
+                        </div>
+                        <span class="text-sm text-gray-600">(120)</span>
+                    </div>
+                    <p class="text-gray-600 text-sm mb-4 line-clamp-3">
+                        Juda qulay va zamonaviy futbolka, yuqori sifatli matodan tayyorlangan. Har qanday mavsumda kiyish mumkin.
+                    </p>
+                    <button class="w-full bg-blue-600 hover:bg-blue-700 text-white py-3 rounded-lg transition-colors flex items-center justify-center">
+                        <i class="fas fa-shopping-cart mr-2"></i>
+                        Savatga qo'shish
+                    </button>
+                </div>
+            </div>
+            </div>
+            
+
+            </div>
+
+         </div>
+         </div>
+         </div>
+      </section>
+   </main>
+
+
+    <main2 class="flex-grow">
+      <section class="py-5">
+         <div class="container mx-auto ">
+            <h1 class="text-center text-2xl text-red-500 font-bold">PRODUCTS 2</h1>
+            <div id="products" class="grid md:grid-cols-3 gap-4">
+               <div class="bg-white rounded-xl shadow-md overflow-hidden card-hover group">
+                <div class="relative overflow-hidden">
+                    <img 
+                        src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/968e8180-e165-4fdc-9f71-88289f5de255.png" 
+                        alt="Erkaklar uchun zamonaviy futbolka, oq rangda, premium mato"
+                        class="w-full h-48 object-contain transition-transform duration-300 group-hover:scale-105"
+                    >
+                    <div class="absolute top-2 right-2 bg-blue-600 text-white text-xs px-2 py-1 rounded-full">
+                        erkaklar kiyimi
+                    </div>
+                </div>
+                <div class="p-4">
+                    <h3 class="font-semibold text-lg text-gray-800 mb-2 line-clamp-2">
+                        Erkaklar uchun zamonaviy futbolka
+                    </h3>
+                    <p class="text-blue-600 font-bold text-xl mb-3">
+                        $109.95
+                    </p>
+                    <div class="flex items-center mb-3">
+                        <div class="flex mr-2">
+                            <i class="fas fa-star rating-star"></i>
+                            <i class="fas fa-star rating-star"></i>
+                            <i class="fas fa-star rating-star"></i>
+                            <i class="fas fa-star rating-star"></i>
+                            <i class="fas fa-star-half-alt rating-star"></i>
+                        </div>
+                        <span class="text-sm text-gray-600">(120)</span>
+                    </div>
+                    <p class="text-gray-600 text-sm mb-4 line-clamp-3">
+                        Juda qulay va zamonaviy futbolka, yuqori sifatli matodan tayyorlangan. Har qanday mavsumda kiyish mumkin.
+                    </p>
+                    <button class="w-full bg-blue-600 hover:bg-blue-700 text-white py-3 rounded-lg transition-colors flex items-center justify-center">
+                        <i class="fas fa-shopping-cart mr-2"></i>
+                        Savatga qo'shish
+                    </button>
+                </div>
+            </div>
+            </div>
+            
+
+            </div>
+
+         </div>
+         </div>
+         </div>
+      </section>
+   </main2>
+
+   <footer class="bg-black py-5 text-white">
+      <div class="container mx-auto flex initial-scale justify-between">
+         <p>ALLRights reserved &#9762;</p>
+         <p class="">copyright &#169; 2023 by litech ACADEMY</p>
+
+      </div>
+   </footer>
+   <script src="app.js"></script>
+</body>
+
+</html>
